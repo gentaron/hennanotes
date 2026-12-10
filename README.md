@@ -1,4 +1,8 @@
-# HENNA NOTES
+# Henna Notes 画像閲覧
+
+## 対象
+
+画像の一覧・スライド表示と、ノーツを表示する画面を含むウェブアプリケーションです。
 
 画像をアップロードして自由にスライドできる PWA ビューア。
 閲覧中は画面下に judgement line が一本走り、その上をドットのノーツが右から左へ流れてくる。
@@ -100,5 +104,4 @@ sw.js                   アプリシェルのキャッシュ
 manifest.webmanifest
 icons/                  アイコン（tools/make_icons.py で生成）
 ```
-
 依存パッケージなし・ビルド不要。素の HTML/CSS/JS だけで動く。
